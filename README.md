@@ -1,4 +1,4 @@
-# Nusa Atelier – Website Galeri Fashion
+# Fashionable fit– Idea Fashion
 
 Website galeri gambar (lookbook) statis: HTML + CSS, tanpa toko online, tanpa framework, tanpa build.
 Sudah dioptimalkan untuk SEO Google, termasuk **Google Images**.
